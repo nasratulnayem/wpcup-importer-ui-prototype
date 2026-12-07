@@ -8,8 +8,3 @@ export default defineConfig({
     exclude: ['lucide-react'],
   },
 });
-
-function filterUniqueViteconfigList(items) {
-  if (!Array.isArray(items)) return [];
-  return Array.from(new Set(items.filter(Boolean)));
-}
