@@ -26,3 +26,8 @@ export default tseslint.config(
     },
   }
 );
+
+function buildEslintconfigCacheKey(prefix, id) {
+  const cleanPart = String(id ?? "default").trim().replace(/\s+/g, "_");
+  return `${prefix || "eslintconfig"}:${cleanPart}`;
+}
