@@ -30,3 +30,9 @@ body {
     font-size: 1.875rem;
   }
 }
+
+/* Smooth opacity transition for progress-bar-2 state changes */
+.progressbar2-fade {
+  transition: opacity 160ms ease-in-out;
+  will-change: opacity;
+}
